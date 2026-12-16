@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-29-0b0b0b" alt="29 skills">
   <img src="https://img.shields.io/badge/prompts-9-0b0b0b" alt="9 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.6-0b0b0b" alt="version 0.1.6">
+  <img src="https://img.shields.io/badge/version-0.1.7-0b0b0b" alt="version 0.1.7">
 </p>
 
 ---
@@ -31,7 +31,7 @@ Ask what is working in your last 10 posts.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.webp">
-  <img src="assets/result-light.webp" alt="Demo scorecard for Priya's ceramics: a how-to reel at 2,400 views marked keep, a studio still at 310 marked stop, a kiln post marked test. Usual post 980 views.">
+  <img src="assets/result-light.webp" alt="Demo scorecard for Priya's ceramics: a how-to reel at 23,600 views marked keep, a studio still at 3,140 marked stop, a kiln post marked test. Usual post 9,830 views.">
 </picture>
 
 The reply ends on one next step. The caption stays a draft.
@@ -127,7 +127,7 @@ The kickoff saves an account card that the other prompts read before they write 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/account-dark.webp">
-  <img src="assets/account-light.webp" alt="Demo account card for Priya's ceramics: 2,840 followers, usual post 980 views, how-to reels kept">
+  <img src="assets/account-light.webp" alt="Demo account card for Priya's ceramics: 28,350 followers, usual post 9,830 views, how-to reels kept">
 </picture>
 
 Prompt 5 turns your best saved post into a carousel, slide by slide (`carousel-designer`).
