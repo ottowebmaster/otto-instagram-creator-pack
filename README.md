@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-29-0b0b0b" alt="29 skills">
   <img src="https://img.shields.io/badge/prompts-9-0b0b0b" alt="9 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.7-0b0b0b" alt="version 0.1.7">
+  <img src="https://img.shields.io/badge/version-0.1.8-0b0b0b" alt="version 0.1.8">
 </p>
 
 ---
@@ -151,7 +151,7 @@ Demo data again: Priya's studio is invented.
 <details>
 <summary><b>Do I need an Otto account?</b></summary>
 
-Yes. The kickoff reads your Instagram through Otto. If it isn't connected, the prompt gives you the connect page instead of a guess.
+Yes. The kickoff reads your Instagram through Otto. If it isn't connected, the prompt gives you the connect page instead of a guess. Connecting Otto and reading your accounts is free on every plan.
 </details>
 
 <details>
@@ -172,6 +172,42 @@ The prompt asks which one before any numbers, then stays with that one.
 It says the account is too thin to call a usual post, and it doesn't invent a benchmark from other creators.
 </details>
 
+<details>
+<summary><b>What can Otto see on my Instagram?</b></summary>
+
+Only the account you connected and picked. It reads your posts with their views, watch time, saves and comments, where Instagram returns them, and compares views, not reach. What a kickoff learns is saved in a `brand/` folder in your own working folder, or, in claude.ai and ChatGPT, given to you as a card to paste back.
+</details>
+
+<details>
+<summary><b>Does it work with a personal Instagram account?</b></summary>
+
+No. Otto reads Instagram through a Business or Creator account linked to a Facebook Page. The [Start Here pack's FAQ](https://github.com/ottowebmaster/otto-start-here-pack#faq) has the three-step fix.
+</details>
+
+<details>
+<summary><b>How is this different from asking ChatGPT for captions?</b></summary>
+
+A plain chat writes from nothing. These prompts first read your own posts through Otto, find the ones that beat your usual post, and model the hook, script or caption on them, naming the post each one comes from.
+</details>
+
+<details>
+<summary><b>Can it study other accounts in my niche?</b></summary>
+
+Only in stage 2 of the kickoff, after you say yes. Otto can't read another account's posts, so you paste or screenshot their recent posts, or it looks at their ads. Only public numbers are used, and no caption is copied.
+</details>
+
+<details>
+<summary><b>Is the Instagram creator pack free?</b></summary>
+
+Yes. The prompts and skills are free and MIT licensed, and connecting Otto and reading your accounts is free on every plan. Posting, scheduling, comment auto-replies, the Otto app, and changing an ad, a budget or an audience through Otto are Otto Pro.
+</details>
+
+<details>
+<summary><b>Does it work in ChatGPT, and do I need Claude Code?</b></summary>
+
+The prompts work in Claude or ChatGPT with Otto connected, with nothing to install. The skills are for Claude, and you don't need Claude Code: in claude.ai or the desktop app, download the skill zips from the latest release and upload each one in Settings, Capabilities, Skills. In Claude Code, the two install commands above add the whole pack.
+</details>
+
 ## License
 
-MIT. Made by [Otto Webmaster](https://ottowebmaster.com). More skills: [otto-content-skills](https://github.com/ottowebmaster/otto-content-skills).
+MIT. Made by [Otto Webmaster](https://ottowebmaster.com). More packs and skills: every public Otto repo is at [github.com/ottowebmaster](https://github.com/ottowebmaster).
