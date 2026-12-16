@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="Otto Instagram creator pack: write the next post from what already wins on your own account" width="100%">
 </p>
 
-<h3 align="center">See what already wins on your Instagram, then write the next post from it.<br><sub>Works in Claude or ChatGPT once Otto is connected.</sub></h3>
+<h3 align="center">See what already wins on your Instagram, then write the next post from it.<br><sub>Free: the prompts and skills are MIT licensed, and connecting Otto costs nothing.<br>Built and tested on Claude. The prompts also work in ChatGPT with Otto connected.</sub></h3>
 
 <p align="center">
   <a href="https://ottowebmaster.com/mcp"><img src="https://img.shields.io/badge/Connect%20Otto%20to%20Claude-1E9CF3?style=for-the-badge" alt="Connect Otto to Claude"></a>
@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-29-0b0b0b" alt="29 skills">
   <img src="https://img.shields.io/badge/prompts-9-0b0b0b" alt="9 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.5-0b0b0b" alt="version 0.1.5">
+  <img src="https://img.shields.io/badge/version-0.1.6-0b0b0b" alt="version 0.1.6">
 </p>
 
 ---
@@ -23,21 +23,22 @@
 - **Why it's different:** The kickoff builds an account card from your own posts first. Accounts like yours are a second step, and only after you say yes.
 - **What you get:** A keep, stop and test list, then a draft you can post yourself. Replies to comments stay drafts.
 - **Start:** Connect Instagram, then paste the kickoff in [PROMPTS.md](PROMPTS.md).
+- **Cost:** free. The prompts and skills are MIT licensed, and connecting Otto to Claude or ChatGPT costs nothing. The few steps that need Otto Pro are named under [Good to know](#good-to-know).
 
 ## See it
 
 Ask what is working in your last 10 posts.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.png">
-  <img src="assets/result-light.png" alt="Demo scorecard for Priya's ceramics: a how-to reel at 2,400 views marked keep, a studio still at 310 marked stop, a kiln post marked test. Usual post 980 views.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.webp">
+  <img src="assets/result-light.webp" alt="Demo scorecard for Priya's ceramics: a how-to reel at 2,400 views marked keep, a studio still at 310 marked stop, a kiln post marked test. Usual post 980 views.">
 </picture>
 
 The reply ends on one next step. The caption stays a draft.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/next-dark.png">
-  <img src="assets/next-light.png" alt="Demo next step for Priya's ceramics: script a how-to reel, model the opening on her Dec 2 reel, and keep the caption as a draft">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/next-dark.webp">
+  <img src="assets/next-light.webp" alt="Demo next step for Priya's ceramics: script a how-to reel, model the opening on her Dec 2 reel, and keep the caption as a draft">
 </picture>
 
 The business in these pictures is invented. The numbers are demo data, not a customer.
@@ -119,6 +120,24 @@ The business in these pictures is invented. The numbers are demo data, not a cus
 | 5. Turn my best post into a carousel | a 7 to 10 slide carousel from your best saved post. |
 | 6. Caption, hashtags and alt text | a short caption and a full one, plus hashtags and alt text. |
 | 7. Reply to my comments | draft replies only. Nothing is sent. |
+
+### More examples
+
+The kickoff saves an account card that the other prompts read before they write (`instagram-kickoff`).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/account-dark.webp">
+  <img src="assets/account-light.webp" alt="Demo account card for Priya's ceramics: 2,840 followers, usual post 980 views, how-to reels kept">
+</picture>
+
+Prompt 5 turns your best saved post into a carousel, slide by slide (`carousel-designer`).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/carousel-dark.webp">
+  <img src="assets/carousel-light.webp" alt="Demo carousel for Priya's ceramics: three slides about a Saturday glaze class in coloured blocks, nothing posted">
+</picture>
+
+Demo data again: Priya's studio is invented.
 
 ## Good to know
 
